@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    margin: 10vh 25vw;
+}
+
+.container img{
+    width: 100%;
+    height: auto;
+}
+
+.container button{
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to right, blue, purple);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
